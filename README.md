@@ -34,6 +34,7 @@ A collection of awesome Python frameworks, libraries, software, programs and res
 
 - [Rich](https://rich.readthedocs.io/) - Beautiful terminal formatting with tables, progress bars, and syntax highlighting
 - [Typer](https://typer.tiangolo.com/) - Build CLI applications with Python 3.6+ type hints
+- [Depyore](https://github.com/uniqueopensource/depyore) - Recreates older Python or Node.js dependency environments so developers can compare behavior before and after an update.
 
 ## API Development
 
